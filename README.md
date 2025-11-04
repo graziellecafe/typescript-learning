@@ -1,1 +1,1 @@
-# typescript-learning
+# Typescript Course ✨
